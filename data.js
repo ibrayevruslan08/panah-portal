@@ -2,7 +2,7 @@
 window.CC = {
   updated: '2026-11-06',
   /* Google Apps Script web-app URL (see backend/SETUP.md). */
-  api: '',
+  api: 'https://script.google.com/macros/s/AKfycbyQQrVEDb7QB_ofZZYcM-W-1NovvU0FHAaTCUyFAE8ufo2Wp1ruDk0yk62erayhr3xz/exec',
   company: {
     name: 'Panah Group',
     tag: 'Panah Construction · умные дома у моря в Искеле и Фамагусте',
